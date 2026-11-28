@@ -1,0 +1,28 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Build output directories
+target/
+out/
+
+# Package files
+*.war
+*.ear
+
+# Keep library JARs needed for non-Maven build/run scripts
+!lib/*.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS generated files
+Thumbs.db
+[Dd]esktop.ini
+.DS_Store
